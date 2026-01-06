@@ -22,7 +22,7 @@ export default function Logout() {
 
   return (
     <button
-      className="w-1/2 rounded-lg bg-blue-600 py-3 text-white font-semibold hover:bg-blue-700 transition-colors duration-200"
+      className="w-20 rounded-lg bg-red-600 py-3 text-white font-semibold hover:bg-red-700 transition-colors duration-200"
       onClick={handleLogout}
     >
       Logout

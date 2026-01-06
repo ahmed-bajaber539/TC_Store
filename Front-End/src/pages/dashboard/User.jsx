@@ -4,7 +4,6 @@ import { baseURL, users as usersEndpoint } from "../../Api/Api";
 import Cookies from "universal-cookie";
 import { Link } from "react-router-dom";
 
-import Logout from "../website/Logout";
 import Loading from "../../components/website/Loading";
 import { faPenToSquare, faTrash } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -134,8 +133,6 @@ export default function Users() {
           </tbody>
         </table>
       </div>
-
-      <Logout />
 
       {/* Modal */}
       {showModal && (

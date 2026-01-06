@@ -31,7 +31,7 @@ export default function Register() {
     try {
       const res = await axios.post(`${baseURL}/api/${reg}`, form);
       cookies.set("tc", res.data.token, { path: "/", maxAge: 3600 });
-      navigate("/dashboard");
+      navigate("/");
     } catch (error) {
       if (error.response) {
         if (error.response.status === 422) {
