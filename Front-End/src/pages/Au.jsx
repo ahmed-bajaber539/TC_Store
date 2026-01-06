@@ -4,8 +4,9 @@ import { Navigate, Outlet, useNavigate } from "react-router-dom";
 import Cookies from "universal-cookie";
 import { baseURL, USER } from "../Api/Api";
 import Loading from "../components/website/Loading";
+import Err403 from "./dashboard/403";
 
-export default function Auth() {
+export default function Auth({ allowedRole }) {
   const cookies = new Cookies();
   const token = cookies.get("tc");
   const [user, setUser] = useState(undefined);
@@ -26,5 +27,5 @@ export default function Auth() {
 
   if (user === undefined) return <Loading message=" عاين بنتاكد" />;
 
-  return <Outlet />;
+  return allowedRole.includes(user.role) ? <Outlet /> : <Err403 />;
 }
